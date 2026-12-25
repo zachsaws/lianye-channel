@@ -1,4 +1,4 @@
-# 联野
+# 联野 · 渠道研究
 
 ### 好产品，不该输在渠道上。
 
@@ -8,7 +8,6 @@ AI 正在让更多产品成为可能：新的硬件、新的交互，也有新�
 
 联野探索的是这一环节的变化：把分散的渠道知识、合作过程与经营反馈连接起来，让新品更快找到值得进入的销售通路，让渠道更容易判断一款陌生产品是否值得经营。
 
-[查看公开官网](https://lianye-channel.zachsaw.chatgpt.site/) · [阅读研究资料](research/README.md) · [浏览渠道目录](research/channels/channel-directory.csv)
 
 ## 我们在做什么
 
@@ -28,35 +27,8 @@ AI 正在让更多产品成为可能：新的硬件、新的交互，也有新�
 
 | 目录 | 内容 |
 | --- | --- |
-| [`site/`](site/) | 已获认可的完整静态官网：原创视觉、首屏动画、渠道浏览、AI 经验模块与移动端适配 |
 | [`research/channels/`](research/channels/) | 渠道目录、来源映射、专题研究、去重与覆盖审查 |
 | [`research/strategy/`](research/strategy/) | 对成熟分销商的研究、项目差异化、经验复用与表达判断 |
 | [`research/README.md`](research/README.md) | 研究阅读顺序与资料使用说明 |
 
 研究资料保留推导和修正过程。继续迭代时，应从当前来源映射与专题结论开始阅读，避免把旧轮次判断直接用于官网。
-
-## 本地查看
-
-无需安装依赖或构建，在仓库目录运行：
-
-```sh
-python3 -m http.server 8000 --directory site
-```
-
-打开 http://localhost:8000 即可。主要页面为 `site/index.html`。
-
-## 继续迭代
-
-内容面向 AI 产品创业者、渠道经营者与投资人。文案应简短具体，视觉保持彩色、具象、统一；每个模块说明不同的事。当前渠道研究聚焦中国市场，海外通路留待后续版本。
-
-修改后检查完整页面、动效播放、渠道筛选、键盘操作、移动端和联系入口。仓库为私有，官网公开；提交代码不会自动覆盖线上网站。正式发布需获得项目负责人的授权。
-
-合作咨询：[zachsaws@gmail.com](mailto:zachsaws@gmail.com)。
-
-## 当前研究预览（未发布）
-
-[`site-preview/`](site-preview/)保留已认可首屏与彩色视觉，加入新增候选通路、拟交付说明和渠道反馈到行动的假设场景。日期切换为确定性示意，不是已上线AI产品。
-
-[阶段决策入口](research/current/decision-review.md) · [反馈独立对照](research/prototype/feedback-decision-findings-v1.md) · [强规则边界](research/prototype/feedback-rule-comparison-v1.md)。这些测试不证明真实采购意愿、渠道增长或跨项目网络效应。
-
-预览需从仓库根目录启动本地服务，再访问 `/site-preview/`；它引用 `site/` 中的原有素材，不能单独搬走目录。公开官网未替换。
